@@ -142,6 +142,13 @@ cargo clippy --all-targets
 
 Claude Opus 5.5 (Anthropic) contributed to the development of this project.
 
+## Related projects
+
+- [MoniPI](https://github.com/abreheret/MoniPI), by the same author: a lightweight monitor for a
+  Raspberry Pi home server. It keeps a long history of PhotoPI's CPU, memory
+  and disk reads and writes, checks that its API answers, and can start or stop
+  it from a web page.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Immich belongs to its authors; the Immich app is
